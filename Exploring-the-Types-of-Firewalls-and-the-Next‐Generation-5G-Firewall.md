@@ -101,7 +101,7 @@ Secure Edge Computing: 5G's emphasis on low-latency services highlights the impo
 
 **Next-Generation Security for 5G Networks: SecGen's Cutting-Edge Firewall Solutions**
 
-Establishing a reliable 5G firewall is crucial to protecting modern networks from intrusion. By assembling a team of committed specialists with in-depth experience in[telecom cybersecurity](https://secgen.com/cyber-security-solutions.php), SecGen has established itself as a reliable and trustworthy security provider in the telecoms business. 
+Establishing a reliable 5G firewall is crucial to protecting modern networks from intrusion. By assembling a team of committed specialists with in-depth experience in [telecom cybersecurity](https://secgen.com/cyber-security-solutions.php), SecGen has established itself as a reliable and trustworthy security provider in the telecoms business. 
 
 Businesses may upgrade their mobile networks with ease knowing that SecGen is taking care of their network security. Thanks to SecGen, businesses may extend their operations without jeopardizing the security of their networks or their standing in the public eye. Protecting 5G networks for the future is critical, and SecGen is here to help companies with their security needs.
 
