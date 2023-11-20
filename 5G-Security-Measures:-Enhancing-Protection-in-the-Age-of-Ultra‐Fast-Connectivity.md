@@ -49,7 +49,7 @@ In addition, the 5G firewall is made to accommodate the wide variety of gadgets 
 
 Exploring the Trio of Firewall Types: Which One Suits You?
 
-When it comes to safeguarding your digital assets, firewalls are your first line of defence. There are three primary types of firewalls, each with distinct characteristics and purposes. Let’s take a closer look at these three categories:
+When it comes to safeguarding your digital assets, firewalls are your first line of defence. There are three primary types of firewalls, each with distinct characteristics and purposes. 
 
 Packet Filtering Firewalls: Firewalls that use packet filtering are essentially vigilant gatekeepers. They perform a thorough examination of data packets as they enter and leave a network. Their choice-making is governed by a rigid set of parameters. 
 
