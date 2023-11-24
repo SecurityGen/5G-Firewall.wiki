@@ -21,7 +21,7 @@ Table of Contents:
    5.4 Potential for Jamming and Spoofing
    5.5 Reliance on Software
    5.6 Data Privacy Concerns
-6. Navigating 5G Firewall Protection with SecGen
+6. Navigating 5G Firewall Protection with SecurityGen
 
 Entering the 5G Era: Security Imperatives and Challenges
 
@@ -93,8 +93,8 @@ Potential for Jamming and Spoofing: Given the higher frequency bands used by 5G,
 
 Reliance on Software: The software-first design of 5G facilitates quick updates and more adaptability, but it also creates new security holes that might be exploited if the system isn't constantly patched.
 
-Steering Through 5G Firewall Safeguards with SecGen
+Steering Through 5G Firewall Safeguards with SecurityGen
 
 Strong security systems are crucial as we head into the core of the 5G revolution. The 5G firewall keeps out unwanted visitors to provide secure connections at all times. 
 
-If you choose with industry leaders like [SecGen](https://secgen.com/next-generation-firewall), you can rest assured that your 5G firewall will be protected by the latest technology and that any new threats will be met head-on. Feel safe in a 5G world that is quick and secure thanks to SecGen's leadership.
+If you choose with industry leaders like [SecurityGen](https://secgen.com/next-generation-firewall), you can rest assured that your 5G firewall will be protected by the latest technology and that any new threats will be met head-on. Feel safe in a 5G world that is quick and secure thanks to SecurityGen's leadership.
