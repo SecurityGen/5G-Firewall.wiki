@@ -46,7 +46,7 @@ VI. SecurityGen: Safeguarding 5G Networks Worldwide
 
 5G signalling refers to the communication protocols that allow different parts of the 5G network architecture to interact, register devices, establish connections, and maintain seamless mobility. Unlike previous generations, [5G](https://drive.google.com/open?id=1cEcjm5MlukIZ_QPKM0foD3bRAqUZknAit6kJmLe045U) introduced a new service-based architecture that relies heavily on advanced signalling to deliver next-generation speed and low latency. 
 
-This article will provide an overview of what 5G signalling protocols are, why they are important, how they enable 5G capabilities, and the role they play in managing devices and traffic within the network.
+This article will provide an overview of what [5g signalling](https://secgen.com/next-generation-firewall) protocols are, why they are important, how they enable 5G capabilities, and the role they play in managing devices and traffic within the network.
 
 **Essential Insights into 5G Signalling**
 
