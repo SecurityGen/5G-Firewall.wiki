@@ -12,9 +12,6 @@ With the proliferation of connected devices and the deployment of edge computing
 **Authentication and Authorization:**
 Traditional authentication methods may prove inadequate in the expansive 5G landscape, where a vast number of devices require seamless and secure access to network resources. SecurityGen harnesses state-of-the-art authentication protocols such as 5G-AKA (Authentication and Key Agreement) and integrates robust authorization mechanisms. This ensures that only authorized entities can access sensitive network functions and services.
 
-**Privacy and Data Confidentiality:**
-With sensitive information traversing 5G networks at unprecedented speeds, preserving privacy and ensuring data confidentiality are non-negotiable. SecurityGen employs end-to-end encryption and secure tunneling techniques to shield signaling messages from eavesdropping and unauthorized access. This safeguards user privacy and sensitive data from prying eyes.
-
 **Resilience to Denial-of-Service (DoS) Attacks:**
 As 5G networks serve as the backbone of critical infrastructure and essential services, they become prime targets for malicious actors seeking to disrupt operations through DoS attacks. SecurityGen implements robust traffic filtering mechanisms and anomaly detection algorithms to mitigate the impact of such attacks, ensuring uninterrupted service availability.
 
